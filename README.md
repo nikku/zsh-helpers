@@ -1,5 +1,7 @@
 # zsh-helpers
 
+[![CI](https://github.com/nikku/zsh-helpers/actions/workflows/CI.yml/badge.svg)](https://github.com/nikku/zsh-helpers/actions/workflows/CI.yml)
+
 Zsh utilities for navigating projects and Git branches.
 
 ## Install
