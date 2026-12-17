@@ -1,5 +1,7 @@
 # zsh-helpers
 
+[![CI](https://github.com/nikku/zsh-helpers/actions/workflows/CI.yml/badge.svg)](https://github.com/nikku/zsh-helpers/actions/workflows/CI.yml)
+
 Zsh utilities for navigating projects and Git branches.
 
 ## Install
@@ -44,10 +46,12 @@ Both utilities complete names by precedence:
 
 If a substring or shortcut matches multiple names, the first Tab lists them and keeps your input; the next Tab cycles through them.
 
-## Test
+## Development
+
+Prepare the project by installing Zsh, Git, and GNU coreutils (for `timeout`).
+
+Run all tests from the repository root:
 
 ```sh
 zsh test/run.zsh
 ```
-
-Tests require `zsh`, `git` and `timeout`.
