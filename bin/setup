@@ -1,0 +1,14 @@
+#!/usr/bin/env zsh
+# Prints the configuration required to use these helpers.
+
+root=${0:A:h:h}
+
+cat <<EOF
+Add the following to your ~/.zshrc, after compinit:
+
+  # Directory containing <owner>/<project> checkouts, used by p
+  P_PROJECT_ROOT="\$HOME/projects"
+
+  source "$root/p.zsh"
+  source "$root/gm.zsh"
+EOF
